@@ -1,0 +1,48 @@
+button{
+  background: none;
+  border: none;
+  padding: 12px;
+}
+
+button i{
+  transform: scale(3);
+  color: white;
+  padding: 12px;
+}
+
+button i:hover{
+  transform: scale(3);
+  color: #EA580C;
+  transition: 0.5s;
+}
+
+.button-icon{
+  transform: scale(2);
+}
+
+.button-icon:hover{
+  color: #EA580C;
+  transition: 0.5s;
+  transform: scale(2);
+}
+
+.get-started-button{
+  font-family: "Shrikhand", serif;
+  color: #FFFBEB;
+  background-color: rgba(254, 243, 199, 0.3);
+  padding: 18px 100px;
+  border-radius: 12px;
+}
+
+.get-started-button:hover{
+  color: #EA580C;
+  background: none;
+  font-size: 28px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.get-started-button:active{
+  color: #ea5a0c76;
+  font-size: 20px;
+}

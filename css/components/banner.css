@@ -1,0 +1,22 @@
+.banner{
+  background: RGBA(3, 3, 3, 1);
+  background: linear-gradient(180deg,rgba(3, 3, 3, 1) 50%, rgba(41, 37, 36, 0.92) 100%);
+  background-size: cover;
+  padding: 200px 0;
+  }
+
+  .banner-card{
+    display: flex;
+    border-top: 1px solid #FEF3C7;
+    border-bottom: 1px solid #FEF3C7;
+    margin-bottom: 32px;
+  }
+
+
+  .banner-button{
+    text-decoration: none;
+    padding: 10px 50px;
+    margin: auto;
+    border-radius: 6px;
+    text-align: center;
+  }
